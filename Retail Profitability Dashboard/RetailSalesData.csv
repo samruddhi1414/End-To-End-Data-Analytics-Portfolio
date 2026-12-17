@@ -1,0 +1,11 @@
+Order ID,Customer ID,Product Name,Category,Sub-Category,Sales,Quantity,Profit,Discount,Region,Order Date,Ship Mode,Inventory Days,City,State
+O1,C1,Logitech Mouse,Technology,Accessories,25.99,2,5,0.1,East,15-01-2024,Standard Class,50,New York,NY
+O2,C2,HP Laptop,Technology,Computers,899.99,1,120,0.15,West,10-02-2024,Second Class,20,San Francisco,California
+O3,C3,Office Chair,Furniture,Chairs,150,2,30,0.05,Central,22-03-2024,Standard Class,35,Chicago,Illinois
+O4,C4,Canon Printer,Technology,Peripherals,120.49,1,15,0.1,South,05-04-2024,First Class,10,Austin,Texas
+O5,C5,Notepad Pack,Office Supplies,Paper,8.99,5,2.5,0,East,20-01-2024,Same Day,100,Boston,Massachusetts
+O6,C6,Stapler,Office Supplies,Blinders,14.5,3,1.75,0.05,Central,01-03-2024,Standard Class,80,Detroit,Michigan
+O7,C7,Standing Desk,Furniture,Tables,399.99,1,50,0.1,West,28-02-2024,Second Class,12,Los Angeles,California
+O8,C8,Desk Lamp,Furniture,Accessories,39.95,2,6,0.08,South,12-04-2024,Standard Class,22,Miami,Florida
+O9,C9,iPad Case,Technology,Accessories,29.99,1,4,0.12,South,18-03-2024,First Class,60,Philadelphia,Pennsylvania
+O10,C10,Paper Shredder,Office Supplies,Machines,89.95,1,10,0.1,Central,30-01-2024,Second Class,15,St. Louis,Missouri
